@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number | Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div id="confetti-container"></div> 
+
+    <main class="game-container">
+
+        <header class="header">
+            <div>
+                <h1>🎯 Guess The Number</h1>
+                <p class="subtitle">Can you crack the secret number?</p>
+            </div>
+
+            <div class="high-score">
+                🏆 High Score
+                <h2 id="highScore">0</h2>
+            </div>
+        </header>
+
+        <p class="instruction">
+            I'm thinking of a number between
+            <span id="range">1 and 100</span>
+        </p>
+
+        <div class="difficulty">
+            <button class="level active" data-max="50">⭐ Easy</button>
+            <button class="level" data-max="100">⚡ Medium</button>
+            <button class="level" data-max="1000">👑 Hard</button>
+        </div>
+
+        <div class="input-area">
+            <input
+                type="number"
+                id="guessInput"
+                placeholder="Enter your guess..."
+                min="1"
+            >
+
+            <button id="guessBtn" class="guess-btn">
+                🚀 Guess
+            </button>
+        </div>
+
+        <div class="feedback" id="feedback">
+            <div class="bulb">💡</div>
+            <div>
+                <h2 id="message">Let's start guessing!</h2>
+                <p id="hint">Make a guess and find the number.</p>
+            </div>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <span>🔄</span>
+                <div>
+                    <p>Attempts</p>
+                    <h2 id="attempts">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <span>⭐</span>
+                <div>
+                    <p>Score</p>
+                    <h2 id="score">0</h2>
+                </div>
+            </div>
+
+        </div>
+
+        <button id="restartBtn" class="restart-btn">
+            ↻ Restart Game
+        </button>
+
+        <p class="footer">MADE WITH ❤️ BY YOU</p>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
